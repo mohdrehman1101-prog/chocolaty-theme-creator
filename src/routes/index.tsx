@@ -155,11 +155,9 @@ function CafeMenu() {
           <div className="absolute -right-10 -top-16 h-44 w-44 rounded-full border border-primary-foreground/10" />
           <div className="absolute -right-2 -top-7 h-28 w-28 rounded-full border border-primary-foreground/10" />
           <div className="relative flex items-center gap-4">
-            <img
-              src={sayWowLogoAsset}
-              alt="Say Wow logo"
-              className="h-14 w-[118px] shrink-0 object-contain drop-shadow-[0_8px_6px_var(--image-shadow)]"
-            />
+            <div className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-primary-foreground shadow-soft">
+              <img src={sayWowLogoAsset} alt="Say Wow logo" className="w-14 object-contain" />
+            </div>
             <div>
               <p className="font-display text-[25px] font-bold leading-tight">SAY WOW</p>
               <p className="mt-1 text-xs text-primary-foreground/70">Good coffee. Good mood.</p>
